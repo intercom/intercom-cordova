@@ -1,5 +1,17 @@
 # Intercom for Cordova/PhoneGap
 
+## 17.0.0 (2026-12-11)
+
+🚀 Enhancements
+* Updated Intercom Android SDK to 19.1.0 ([19.0.0](https://github.com/intercom/intercom-android/releases/tag/19.0.0), [19.0.1](https://github.com/intercom/intercom-android/releases/tag/19.0.1), [19.1.0](https://github.com/intercom/intercom-android/releases/tag/19.1.0))
+* Updated Intercom iOS SDK to 19.14.0 ([19.13.0](https://github.com/intercom/intercom-ios/releases/tag/19.13.0), [19.14.0](https://github.com/intercom/intercom-ios/releases/tag/19.14.0))
+
+⚡ Important Changes
+* This is a major release because Android SDK 19.0.0 is a new major version. It removes the native `Intercom.setMessengerEnvironment` method, which this plugin doesn't use. If your app calls it from its own native Android code, remove the call and declare the environment in `AndroidManifest.xml` instead, as described in the Android SDK 19.0.0 release notes.
+
+👉 Note
+* The Android SDK is now built with Kotlin 2.3 and requires apps that use Kotlin to be on Kotlin 2.0 or later.
+
 ## 16.8.0 (2026-11-23)
 
 🚀 Enhancements

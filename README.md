@@ -93,7 +93,7 @@ for "Always" access:
 
 To add the plugin to your PhoneGap app, add the following to your `config.xml`:
 ```xml
-<plugin name="cordova-plugin-intercom" version="16.8.0" />
+<plugin name="cordova-plugin-intercom" version="17.0.0" />
 ```
 
 ### Requirements

@@ -5,8 +5,8 @@ var os = require('os');
 var path = require('path');
 
 // The Intercom pod is no longer published to the CocoaPods trunk; fetch the GitHub release instead.
-var VERSION = '19.12.0';
-var SHA256 = '0a036c5f85f644bdcb69972a284c1b9e21b58141c70f2016c1c7aa48bca7072f';
+var VERSION = '19.14.0';
+var SHA256 = 'e74333d0fa9f8b329b1aaf64b9acf98c83fa20690910d787f4365a8619f2f601';
 var RELEASE_URL = 'https://github.com/intercom/intercom-ios/releases/download/' + VERSION + '/Intercom.xcframework.zip';
 
 function cacheDir() {
