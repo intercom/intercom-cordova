@@ -10,6 +10,7 @@
 - (void)loginUnidentifiedUser:(CDVInvokedUrlCommand*)command;
 - (void)logout:(CDVInvokedUrlCommand*)command;
 - (void)setUserHash:(CDVInvokedUrlCommand*)command;
+- (void)setMessengerStyleId:(CDVInvokedUrlCommand*)command;
 - (void)updateUser:(CDVInvokedUrlCommand*)command;
 
 #pragma mark - Logged in status

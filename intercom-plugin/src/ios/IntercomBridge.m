@@ -37,6 +37,15 @@
     [self sendSuccess:command];
 }
 
+- (void)setMessengerStyleId:(CDVInvokedUrlCommand*)command {
+    id styleId = command.arguments.firstObject;
+    if ([styleId isKindOfClass:[NSNumber class]]) {
+        styleId = [(NSNumber *)styleId stringValue];
+    }
+    [Intercom setMessengerStyleId:[styleId isKindOfClass:[NSString class]] ? styleId : nil];
+    [self sendSuccess:command];
+}
+
 #pragma mark - User Login
 
 - (void)loginUserWithUserAttributes:(CDVInvokedUrlCommand*)command {
