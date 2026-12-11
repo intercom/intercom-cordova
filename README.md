@@ -115,8 +115,21 @@ An example app is provided [here](https://github.com/intercom/intercom-cordova/t
 * The [configuration guide](https://developers.intercom.com/installing-intercom/cordova-phonegap/configuration/) provides info on how to configure Intercom for Cordova/Phonegap.
 * Read our guide on [Push Notifications](https://developers.intercom.com/installing-intercom/cordova-phonegap/push-notifications/) support.
 * Learn how to handle [Deep Linking](https://developers.intercom.com/installing-intercom/cordova-phonegap/deep-linking) in your Cordova app.
+* Choose a Messenger style with `intercom.setMessengerStyleId(styleId)` (see below).
 * Please contact us on [Intercom](https://www.intercom.com/) with any questions you may have, we're only a message away!
 
+### Messenger styles
+
+By default, the Messenger shows the style whose App ID matches your app's package name (Android) or bundle ID (iOS), or
+your default style if none matches. To show a different style, for example when one app serves several brands, set its
+ID when your app launches:
+```javascript
+intercom.setMessengerStyleId('your-style-id');
+```
+
+A style ID that doesn't match one of your mobile Messenger styles is ignored. The ID is kept across app launches and when
+the user logs out. If you change it while a user is logged in, the new style is shown the next time the Messenger opens.
+Pass `null` or an empty string to go back to the default.
 
 ## Acknowledgements
 

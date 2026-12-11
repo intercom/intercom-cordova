@@ -170,6 +170,14 @@ public class IntercomBridge extends CordovaPlugin {
                 callbackContext.success();
             }
         },
+        setMessengerStyleId {
+            @Override void performAction(JSONArray args, CallbackContext callbackContext, CordovaInterface cordova) {
+                // optString turns a JS null into the string "null".
+                String styleId = args.isNull(0) ? null : args.optString(0);
+                Intercom.client().setMessengerStyleId(styleId);
+                callbackContext.success();
+            }
+        },
         logEvent {
             @Override void performAction(JSONArray args, CallbackContext callbackContext, CordovaInterface cordova) {
                 String eventName = args.optString(0);

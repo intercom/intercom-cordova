@@ -67,6 +67,23 @@ var intercom = {
     },
 
     /**
+     * Set which Messenger style your app shows.
+     * @note Call this when your app launches.
+     *
+     * By default, the Messenger shows the style whose App ID matches your app's package name (Android) or bundle ID (iOS),
+     * or your default style if none matches. Use this to choose a different style, for example when one app serves
+     * several brands. A style ID that doesn't match one of your mobile Messenger styles is ignored.
+     *
+     * The style ID is kept across app launches and when the user logs out. If you change it while a user is logged in,
+     * the new style is shown the next time the Messenger opens.
+     *
+     * @param styleId The ID of the Messenger style to show. Pass null or an empty string to clear it.
+     */
+    setMessengerStyleId: function(styleId, success, error) {
+        cordova.exec(success, error, 'Intercom', 'setMessengerStyleId', [styleId]);
+    },
+
+    /**
      * Update a user in Intercom with data specified in an object.
      *
      * @param attributes The object with the user data.
