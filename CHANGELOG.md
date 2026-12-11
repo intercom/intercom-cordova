@@ -2,6 +2,9 @@
 
 ## 17.0.0 (2026-12-11)
 
+✨ New Features
+* Added `setMessengerStyleId` to choose which Messenger style to show, for example when one app serves several brands. By default, the Messenger shows the style whose App ID matches your app's package name (Android) or bundle ID (iOS).
+
 🚀 Enhancements
 * Updated Intercom Android SDK to 19.1.0 ([19.0.0](https://github.com/intercom/intercom-android/releases/tag/19.0.0), [19.0.1](https://github.com/intercom/intercom-android/releases/tag/19.0.1), [19.1.0](https://github.com/intercom/intercom-android/releases/tag/19.1.0))
 * Updated Intercom iOS SDK to 19.14.0 ([19.13.0](https://github.com/intercom/intercom-ios/releases/tag/19.13.0), [19.14.0](https://github.com/intercom/intercom-ios/releases/tag/19.14.0))
