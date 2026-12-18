@@ -1,5 +1,11 @@
 # Intercom for Cordova/PhoneGap
 
+## 17.0.1 (2026-12-18)
+
+🚀 Enhancements
+* Updated Intercom Android SDK to [19.1.1](https://github.com/intercom/intercom-android/releases/tag/19.1.1)
+* Updated Intercom iOS SDK to [19.14.1](https://github.com/intercom/intercom-ios/releases/tag/19.14.1)
+
 ## 17.0.0 (2026-12-11)
 
 ✨ New Features

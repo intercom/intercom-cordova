@@ -17,7 +17,7 @@
 #pragma mark - Intercom Initialisation
 
 - (void)pluginInitialize {
-    [Intercom setCordovaVersion:@"17.0.0"];
+    [Intercom setCordovaVersion:@"17.0.1"];
     #ifdef DEBUG
         [Intercom enableLogging];
     #endif
